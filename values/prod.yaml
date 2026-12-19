@@ -2,7 +2,7 @@
 replicaCount: 3
 
 image:
-  tag: "1.25-alpine"   # Always pin to a specific tag in production!
+  tag: "0.4"   # Always pin to a specific tag in production!
   pullPolicy: Always
 
 service:

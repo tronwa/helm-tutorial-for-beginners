@@ -9,7 +9,7 @@ replicaCount: 2
 # Container image configuration
 image:
   repository: nginxdemos/hello
-  tag: "latest"
+  tag: "0.4"
   pullPolicy: IfNotPresent
 
 # Service configuration
